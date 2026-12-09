@@ -1,1 +1,1 @@
-I am responsible for: Fizz
+I am responsible for: FizzBuzz + Main (พิมพ์ 1-100)
